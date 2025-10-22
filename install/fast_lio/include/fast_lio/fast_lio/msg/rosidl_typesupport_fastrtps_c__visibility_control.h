@@ -1,0 +1,1 @@
+/root/bunker_ws/fastlio2_ws/build/fast_lio/rosidl_typesupport_fastrtps_c/fast_lio/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
